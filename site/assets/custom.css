@@ -1,3 +1,4 @@
+/* (c) EXPLOCAL 2026 */
 /* Quarto centra la imagen de cada figura (clase .quarto-figure-center)
    pero el pie de foto (<figcaption>) es un hermano del <p>/<div> que
    contiene la imagen, no un hijo, así que la regla de Bootstrap

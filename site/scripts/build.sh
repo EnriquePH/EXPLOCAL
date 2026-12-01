@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# (c) EXPLOCAL 2026
 # Compila el libro completo (site/) a Markdown único, PDF, DOCX y LaTeX
 # usando pandoc. Requiere: pandoc, y para el PDF una distribución LaTeX
 # (p.ej. `sudo apt install texlive-latex-recommended texlive-latex-extra

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# (c) EXPLOCAL 2026
 """Genera índice general, índice de figuras e índice de tablas del libro
 PFC escaneando mecánicamente los ficheros finales de capítulos y anexos
 (encabezados Markdown y anclas []{#fig-...}/[]{#tab-...}). Evita transcribir
