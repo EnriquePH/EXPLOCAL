@@ -48,7 +48,9 @@ TAB_ANCHOR_RE = re.compile(r"^\[\]\{#(tabla-[\w.-]+)\}\s*$")
 TAB_CAPTION_RE = re.compile(r"^\*\*(Tabla [^*]+)\*\*")
 # Figuras: ancla fusionada como atributo del propio ![]() para que pandoc
 # la trate como figura flotante real (ver scripts/fix_figures.py).
-FIG_INLINE_RE = re.compile(r"^!\[(Figura [^\]]+)\]\([^)]*\)\{#(figura-[\w.-]+)\}")
+FIG_INLINE_RE = re.compile(
+    r"^!\[(Figura [^\]]+)\]\([^)]*\)\{#(figura-[\w.-]+)\}"
+)
 # Pies de figura sin imagen asociada (huérfanos, en negrita/cursiva triple).
 FIG_ORPHAN_RE = re.compile(r"^\*\*\*Figura ([\w.-]+): ([^*]+)\*\*\*$")
 
@@ -168,8 +170,12 @@ def build_tab_index():
 
 
 def main():
-    (BASE / "indice-general.md").write_text(build_general_index(), encoding="utf-8")
-    (BASE / "indice-figuras.md").write_text(build_fig_index(), encoding="utf-8")
+    (BASE / "indice-general.md").write_text(
+        build_general_index(), encoding="utf-8"
+    )
+    (BASE / "indice-figuras.md").write_text(
+        build_fig_index(), encoding="utf-8"
+    )
     (BASE / "indice-tablas.md").write_text(build_tab_index(), encoding="utf-8")
     print("Índices generados.")
 
